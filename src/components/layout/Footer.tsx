@@ -65,7 +65,7 @@ export default function Footer() {
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1.5 font-medium text-ink transition-colors hover:text-emerald-600"
                 >
-                  <WhatsAppIcon className="h-4 w-4 text-emerald-500" />
+                  <WhatsAppIcon className="h-4 w-4 text-[#25D366]" />
                   <span className="link-underline">Chat on WhatsApp</span>
                 </a>
               </li>
