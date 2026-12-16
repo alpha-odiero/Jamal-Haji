@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { stagger, fadeUp, viewportOnce } from '../../lib/motion'
+import { stagger, fadeUp } from '../../lib/motion'
 import type { Project } from '../../data/projects'
 import ProjectCard from './ProjectCard'
 import type { ReactNode } from 'react'
@@ -33,8 +33,7 @@ export default function ProjectGrid({
     <motion.div
       variants={stagger}
       initial="hidden"
-      whileInView="visible"
-      viewport={viewportOnce}
+      animate="visible"
       className={`grid gap-x-8 gap-y-10 sm:grid-cols-2 ${className}`}
     >
       {projects.map((project) => (

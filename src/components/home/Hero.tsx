@@ -7,11 +7,13 @@ import DesignImage from '../ui/DesignImage'
 import eugineImage from '../../assets/eugine.jpeg'
 import mulaImage from '../../assets/mula.jpeg'
 import johnImage from '../../assets/john.jpeg'
+import jamalImage from '../../assets/jamal.jpg'
 
 const heroImages = [
   { src: eugineImage, alt: 'Portrait of Eugene John Mulah' },
   { src: mulaImage, alt: 'Creative design work by Eugene John Mulah' },
   { src: johnImage, alt: 'Eugene John Mulah designer portrait' },
+  { src: jamalImage, alt: 'Eugene John Mulah portrait' },
 ]
 
 export default function Hero() {
@@ -28,7 +30,8 @@ export default function Hero() {
               variants={fadeUp}
               className="mt-4 font-display text-[2.1rem] font-extrabold leading-[1.1] tracking-tight text-ink sm:text-5xl lg:text-[4rem]"
             >
-              I turn ideas into visuals that people remember.
+              I turn ideas into visuals that{' '}
+              <span className="text-accent">people remember.</span>
             </motion.h1>
             <motion.p
               variants={fadeUp}

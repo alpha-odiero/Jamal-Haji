@@ -42,18 +42,18 @@ export default function ContactCTA() {
                 View My Work
               </Button>
             </div>
-            <p className="mt-6 text-sm text-canvas/60">
-              Prefer to chat?{' '}
+            <div className="mt-6 flex flex-col items-center gap-3">
+              <p className="text-sm text-canvas/60">Prefer to chat?</p>
               <a
                 href="https://wa.me/254729313539"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 font-semibold text-canvas underline underline-offset-4 transition-colors hover:text-accent"
+                className="inline-flex items-center gap-2 rounded-full border border-emerald-400/40 bg-emerald-500/10 px-5 py-2.5 text-sm font-semibold text-canvas transition-all duration-300 hover:bg-emerald-500 hover:text-white"
               >
-                <WhatsAppIcon className="h-3.5 w-3.5 text-emerald-400" />
+                <WhatsAppIcon className="h-4 w-4 text-emerald-400" />
                 Send a WhatsApp message
               </a>
-            </p>
+            </div>
           </div>
         </motion.div>
       </Container>

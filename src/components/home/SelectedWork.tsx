@@ -41,8 +41,7 @@ export default function SelectedWork() {
                 key={project.id}
                 variants={fadeUp}
                 initial="hidden"
-                whileInView="visible"
-                viewport={viewportOnce}
+                animate="visible"
                 className={`h-full ${layout} ${index % 3 === 1 ? 'lg:mt-16' : ''}`}
               >
                 <ProjectCard project={project} size={size} />
