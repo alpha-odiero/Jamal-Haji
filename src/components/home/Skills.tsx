@@ -40,7 +40,7 @@ const skillsData = [
 
 export default function Skills() {
   return (
-    <section className="py-12 lg:py-24">
+    <section id="skills" className="py-12 lg:py-24">
       <Container>
         <SectionHeading
           eyebrow="Skills & Tools"
