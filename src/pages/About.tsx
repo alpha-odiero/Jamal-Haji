@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion'
+﻿import { motion } from 'framer-motion'
 import { Lightbulb, MessageSquare, Search, Compass } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
 import useSeo from '../hooks/useSeo'
@@ -6,6 +6,7 @@ import Container from '../components/ui/Container'
 import SectionHeading from '../components/ui/SectionHeading'
 import Button from '../components/ui/Button'
 import Skills from '../components/home/Skills'
+import Tools from '../components/home/Tools'
 import { fadeUp, stagger, viewportOnce } from '../lib/motion'
 import eugineImage from '../assets/eugine.jpeg'
 
@@ -36,12 +37,12 @@ export default function About() {
   useSeo({
     title: 'About Eugene John Mulah | Graphic & Creative Designer',
     description:
-      'Learn about Eugene John Mulah, a graphic and creative designer who turns ideas into clear, memorable visuals — from brand identity and logo design to graphic and creative design.',
+      'Learn about Eugene John Mulah, a graphic and creative designer who turns ideas into clear, memorable visuals â€” from brand identity and logo design to graphic and creative design.',
   })
 
   return (
     <>
-      {/* 01 — Hero */}
+      {/* 01 â€” Hero */}
       <section className="pt-24 lg:pt-40">
         <Container>
           <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
@@ -80,7 +81,7 @@ export default function About() {
         </Container>
       </section>
 
-      {/* 02 — Personal story */}
+      {/* 02 â€” Personal story */}
       <section className="py-12 lg:py-24">
         <Container>
           <div className="grid gap-10 lg:grid-cols-[1fr_1.4fr] lg:gap-20">
@@ -102,7 +103,7 @@ export default function About() {
               </motion.p>
               <motion.p variants={fadeUp}>
                 I enjoy the process of taking something that exists only as an idea and
-                gradually turning it into something tangible — whether that is a logo,
+                gradually turning it into something tangible â€” whether that is a logo,
                 identity, poster, social media visual or complete creative direction.
               </motion.p>
             </motion.div>
@@ -110,7 +111,7 @@ export default function About() {
         </Container>
       </section>
 
-      {/* 03 — Values */}
+      {/* 03 â€” Values */}
       <section className="py-12 lg:py-24">
         <Container>
           <SectionHeading eyebrow="What I Value" title="A few principles I design by." />
@@ -141,7 +142,7 @@ export default function About() {
         </Container>
       </section>
 
-      {/* 04 — Philosophy */}
+      {/* 04 â€” Philosophy */}
       <section className="bg-canvas-alt py-14 lg:py-28">
         <Container>
           <motion.div
@@ -160,10 +161,11 @@ export default function About() {
         </Container>
       </section>
 
-      {/* 05 — Skills */}
+      {/* 05 - Skills */}
       <Skills />
+      <Tools />
 
-      {/* 06 — CTA */}
+      {/* 06 - CTA */}
       <section className="py-12 lg:py-20">
         <Container>
           <motion.div

@@ -7,6 +7,7 @@ import Philosophy from '../components/home/Philosophy'
 import Process from '../components/home/Process'
 import AboutPreview from '../components/home/AboutPreview'
 import Skills from '../components/home/Skills'
+import Tools from '../components/home/Tools'
 import ContactCTA from '../components/home/ContactCTA'
 
 export default function Home() {
@@ -26,6 +27,7 @@ export default function Home() {
       <Process />
       <AboutPreview />
       <Skills />
+      <Tools />
       <ContactCTA />
     </>
   )
