@@ -32,6 +32,10 @@ const skillsData = [
       'Composition',
     ],
   },
+  {
+    title: 'Design Tools',
+    items: ['Adobe Photoshop', 'Adobe Illustrator', 'Adobe InDesign', 'Figma', 'Canva'],
+  },
 ]
 
 export default function Skills() {
@@ -39,7 +43,7 @@ export default function Skills() {
     <section className="py-12 lg:py-24">
       <Container>
         <SectionHeading
-          eyebrow="Expertise"
+          eyebrow="Skills & Tools"
           title={
             <>
               Creative thinking.
@@ -53,7 +57,7 @@ export default function Skills() {
           initial="hidden"
           whileInView="visible"
           viewport={viewportOnce}
-          className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4"
+          className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5"
         >
           {skillsData.map((group) => (
             <motion.div key={group.title} variants={fadeUp}>
